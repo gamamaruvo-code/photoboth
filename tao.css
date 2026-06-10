@@ -1,0 +1,80 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f8f1e8;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.booth{
+    width:850px;
+    margin:auto;
+    position:relative;
+}
+
+/* webcam hiển thị ở giữa */
+#video{
+    width:500px;
+    height:500px;
+    object-fit:cover;
+    border-radius:20px;
+    border:6px solid #f3c98b;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+
+      transform: scaleX(-1);
+}
+
+.frame{
+    display:none; /* tạm ẩn khung PNG lỗi */
+}
+
+.controls{
+    margin-top:20px;
+}
+
+button,
+#downloadBtn{
+    background:#ff8db4;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:12px 22px;
+    cursor:pointer;
+    margin:10px;
+    text-decoration:none;
+}
+
+#downloadBtn{
+    display:none;
+}
+
+#preview{
+    margin-top:20px;
+    width:350px;
+    border-radius:15px;
+}
+
+#countdown{
+    position:fixed;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:120px;
+    color:white;
+    text-shadow:0 0 20px black;
+    pointer-events:none;
+}
+
+canvas{
+    display:none;
+}

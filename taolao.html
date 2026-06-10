@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photobooth Cute</title>
+
+<link rel="stylesheet" href="tao.css">
+</head>
+
+<body>
+
+<h1>📸 Photobooth Cute</h1>
+
+<div class="booth">
+
+    <video id="video" autoplay playsinline></video>
+
+    <img src="frame.png" class="frame">
+
+</div>
+
+<div id="countdown"></div>
+
+<div class="controls">
+    <button id="captureBtn">
+        📸 Chụp Ảnh
+    </button>
+
+    <a id="downloadBtn"
+       download="photobooth.png">
+       💾 Tải Ảnh
+    </a>
+</div>
+
+<img id="preview">
+
+<canvas id="captureCanvas"></canvas>
+<canvas id="finalCanvas"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
